@@ -13,7 +13,7 @@ jobs:
         with:
           gradle-version: '8.9'
       - run: unzip DramaKu.zip
-      - run: gradle assembleDebug
+      - run: gradle assembleDebug -Dorg.gradle.jvmargs=-Xmx4g
         working-directory: DramaKu
       - uses: actions/upload-artifact@v4
         with:
